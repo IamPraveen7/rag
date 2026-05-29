@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- solid gold circle background -->
+  <circle cx="16" cy="16" r="15" fill="#c49a3c"/>
+  <!-- outer diamond -->
+  <polygon points="16,3 29,16 16,29 3,16" fill="none" stroke="#09090b" stroke-width="1.2" opacity="0.5"/>
+  <!-- inner circle -->
+  <circle cx="16" cy="16" r="9" fill="none" stroke="#09090b" stroke-width="0.9" opacity="0.45"/>
+  <!-- tip dots -->
+  <circle cx="16" cy="3"  r="1.4" fill="#09090b" opacity="0.7"/>
+  <circle cx="29" cy="16" r="1.4" fill="#09090b" opacity="0.7"/>
+  <circle cx="16" cy="29" r="1.4" fill="#09090b" opacity="0.7"/>
+  <circle cx="3"  cy="16" r="1.4" fill="#09090b" opacity="0.7"/>
+  <!-- stacked gem -->
+  <polygon points="16,11 21,16 16,21 11,16" fill="#09090b" opacity="0.45"/>
+  <polygon points="16,13 19,16 16,19 13,16" fill="#09090b" opacity="0.8"/>
+  <polygon points="16,14.5 17.5,16 16,17.5 14.5,16" fill="#09090b"/>
+</svg>

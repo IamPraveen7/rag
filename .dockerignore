@@ -1,0 +1,28 @@
+# Python
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+
+# Secrets — never bake into image
+.env
+.env.*
+
+# Local data — lives on Fly volume at runtime
+data/
+users.json
+faiss_store/
+
+# Frontend deps and build (handled inside Docker)
+frontend/node_modules
+frontend/dist
+
+# Dev / editor
+.git
+.gitignore
+.vscode
+.idea
+*.md
+fly.toml
+deploy.sh
