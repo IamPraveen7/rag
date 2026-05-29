@@ -1,23 +1,10 @@
 # railway.toml — Single service: frontend + backend combined
-# Railway auto-detects this file when connected to your GitHub repo
 
 [build]
-  builder    = "dockerfile"
+  builder        = "dockerfile"
   dockerfilePath = "Dockerfile"
 
 [deploy]
-  startCommand  = "/usr/bin/supervisord -c /etc/supervisor/conf.d/supervisord.conf"
-  restartPolicyType = "on-failure"
-  restartPolicyMaxRetries = 3
-
-[[services]]
-  name = "rag-app"
-
-  [services.ports]
-    port     = 80
-    protocol = "tcp"
-
-  [services.healthcheck]
-    path     = "/api/auth/me"
-    interval = 30
-    timeout  = 10
+  startCommand       = "/usr/bin/supervisord -c /etc/supervisor/conf.d/supervisord.conf"
+  healthcheckPath    = "/api/auth/me"
+  healthcheckTimeout = 30
